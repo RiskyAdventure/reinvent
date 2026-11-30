@@ -4917,7 +4917,7 @@
           {
             "kind": "RowsLayoutRow",
             "spec": {
-              "title": "Watch Cache & Staleness (working-copy additions)",
+              "title": "Watch Cache & Staleness",
               "collapse": false,
               "layout": {
                 "kind": "GridLayout",
@@ -5009,7 +5009,7 @@
           {
             "kind": "RowsLayoutRow",
             "spec": {
-              "title": "Storage — the client view (working-copy additions)",
+              "title": "Storage — the client view",
               "collapse": false,
               "layout": {
                 "kind": "GridLayout",
@@ -5088,7 +5088,7 @@
           {
             "kind": "RowsLayoutRow",
             "spec": {
-              "title": "Admission & AuthN/Z (working-copy additions)",
+              "title": "Admission & AuthN/Z",
               "collapse": false,
               "layout": {
                 "kind": "GridLayout",
